@@ -20,7 +20,7 @@ A [Tauri v2](https://v2.tauri.app) plugin for controlling native system UI eleme
 
 ```toml
 [dependencies]
-tauri-plugin-system-ui = { git = "https://github.com/niceplugin/tauri-plugin-system-ui" }
+tauri-plugin-system-ui = { git = "https://github.com/pgmrDohan/tauri-plugin-system-ui" }
 ```
 
 ### JavaScript

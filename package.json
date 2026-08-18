@@ -13,7 +13,7 @@
     "types": "./dist-js/index.d.cts"
   },
   "repository": {
-    "url": "https://github.com/niceplugin/tauri-plugin-system-ui"
+    "url": "https://github.com/pgmrDohan/tauri-plugin-system-ui"
   },
   "files": [
     "dist-js",
