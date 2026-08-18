@@ -1,0 +1,42 @@
+[package]
+name = "tauri-plugin-system-ui"
+version = "0.1.0"
+authors = ["dohan"]
+description = "Native system UI control (Status Bar, Navigation Bar, Home Indicator, Orientation) for Tauri v2 mobile apps"
+readme = "README.md"
+repository = "https://github.com/niceplugin/tauri-plugin-system-ui"
+homepage = "https://github.com/niceplugin/tauri-plugin-system-ui"
+edition = "2021"
+rust-version = "1.77.2"
+links = "tauri-plugin-system-ui"
+license = "MIT"
+exclude = [
+    "/examples",
+    "/guest-js",
+    "/node_modules",
+    "tsdown.config.ts",
+    "tsconfig.json",
+    "package.json",
+]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-linux-android"]
+
+[package.metadata.platforms.support]
+windows = { level = "none", notes = "" }
+linux = { level = "none", notes = "" }
+macos = { level = "none", notes = "" }
+android = { level = "full", notes = "" }
+ios = { level = "full", notes = "" }
+
+[dependencies]
+tauri = "2"
+serde = "1"
+serde_json = "1"
+thiserror = "2"
+
+[target.'cfg(target_os = "ios")'.dependencies]
+tauri = { version = "2", features = ["wry"] }
+
+[build-dependencies]
+tauri-plugin = { version = "2", features = ["build"] }

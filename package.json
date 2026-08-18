@@ -1,0 +1,35 @@
+{
+  "name": "tauri-plugin-system-ui",
+  "version": "0.1.0",
+  "author": "dohan",
+  "description": "Native system UI control (Status Bar, Navigation Bar, Home Indicator, Orientation) for Tauri v2 mobile apps",
+  "type": "module",
+  "main": "./dist-js/index.cjs",
+  "module": "./dist-js/index.mjs",
+  "types": "./dist-js/index.d.cts",
+  "exports": {
+    "require": "./dist-js/index.cjs",
+    "import": "./dist-js/index.mjs",
+    "types": "./dist-js/index.d.cts"
+  },
+  "repository": {
+    "url": "https://github.com/niceplugin/tauri-plugin-system-ui"
+  },
+  "files": [
+    "dist-js",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsdown --format esm --format cjs",
+    "prepare": "tsdown --format esm --format cjs",
+    "prepublishOnly": "npm run build",
+    "pretest": "npm run build"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.11.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.22.0",
+    "typescript": "^5.0.0"
+  }
+}

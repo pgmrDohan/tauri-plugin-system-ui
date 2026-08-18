@@ -1,0 +1,11 @@
+[default]
+description = "Default permissions for the system-ui plugin. Allows all system UI commands."
+permissions = [
+    "allow-set-status-bar-style",
+    "allow-set-status-bar-visible",
+    "allow-set-navigation-bar-style",
+    "allow-set-home-indicator-auto-hidden",
+    "allow-set-edge-to-edge",
+    "allow-set-immersive-mode",
+    "allow-set-orientation",
+]
